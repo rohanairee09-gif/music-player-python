@@ -1,0 +1,9 @@
+*.pptx
+*.pdf
+*.docx
+*.zip
+*.csv
+*.xlsx
+__pycache__/
+*.pyc
+python_project/
